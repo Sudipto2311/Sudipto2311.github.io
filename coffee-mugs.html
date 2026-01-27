@@ -1,303 +1,407 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Coffee Mugs Catalogue</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Mugs Catalogue</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* -------------------------------
+   Global Styles
+--------------------------------- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5; /* very light pink */
+    color: #333;
+    margin: 20px;
+    line-height: 1.6;
+}
+h3 {
+    color: #E91E63; /* vibrant pink */
+    border-bottom: 3px solid #E91E63;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+.product-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    flex: 1 1 200px;
+    max-width: 250px;
+    padding: 10px;
+    text-align: center;
+}
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.carousel img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+.carousel img.active {
+    opacity: 1;
+}
+.product-card .name {
+    font-weight: bold;
+    color: #C2185B;
+    margin-bottom: 5px;
+}
+.product-card .price {
+    color: #E91E63;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.product-card .order-btn {
+    background-color: #E91E63;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+.product-card .order-btn:hover {
+    background-color: #C2185B;
+}
+@media screen and (max-width: 600px) {
+    .product-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
 </head>
 <body>
 
-<!-- -------------------
-Sub-segment 1: Imported White Mug
--------------------- -->
 <h3>Imported White Mugs</h3>
 <div class="product-grid">
   <div class="product-card">
-    <img src="images/1001.jpg" alt="Imported White Mug 1">
-    <img src="images/1002.jpg" alt="Imported White Mug 2">
+    <div class="carousel">
+      <img src="images/1001.jpg" alt="Imported White Mug 1">
+      <img src="images/1002.jpg" alt="Imported White Mug 2">
+    </div>
     <div class="name">Imported White Mug</div>
     <div class="price">₹199</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
 </div>
 
-<!-- -------------------
-Sub-segment 2: Inner + Handle Colour Mugs
--------------------- -->
 <h3>Inner + Handle Colour Mugs</h3>
 <div class="product-grid">
   <div class="product-card">
-    <img src="images/1003.jpg" alt="Inner Heart Handle Mug">
-    <img src="images/1004.jpg" alt="Inner Heart Handle Mug 2">
+    <div class="carousel">
+      <img src="images/1003.jpg" alt="Inner Heart Handle Mug">
+      <img src="images/1004.jpg" alt="Inner Heart Handle Mug 2">
+    </div>
     <div class="name">Inner Heart Handle Mug</div>
     <div class="price">₹249</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1005.jpg" alt="Inner + Handle Blue Mug">
-    <img src="images/1006.jpg" alt="Inner + Handle Blue Mug 2">
+    <div class="carousel">
+      <img src="images/1005.jpg" alt="Inner + Handle Blue Mug">
+      <img src="images/1006.jpg" alt="Inner + Handle Blue Mug 2">
+    </div>
     <div class="name">Inner + Handle Blue Mug</div>
     <div class="price">₹219</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1007.jpg" alt="Inner + Handle Yellow Mug">
-    <img src="images/1008.jpg" alt="Inner + Handle Yellow Mug 2">
+    <div class="carousel">
+      <img src="images/1007.jpg" alt="Inner + Handle Yellow Mug">
+      <img src="images/1008.jpg" alt="Inner + Handle Yellow Mug 2">
+    </div>
     <div class="name">Inner + Handle Yellow Mug</div>
     <div class="price">₹219</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1009.jpg" alt="Inner + Handle Red Mug">
-    <img src="images/1010.jpg" alt="Inner + Handle Red Mug 2">
+    <div class="carousel">
+      <img src="images/1009.jpg" alt="Inner + Handle Red Mug">
+      <img src="images/1010.jpg" alt="Inner + Handle Red Mug 2">
+    </div>
     <div class="name">Inner + Handle Red Mug</div>
     <div class="price">₹219</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1011.jpg" alt="Inner + Handle Black Mug">
-    <img src="images/1012.jpg" alt="Inner + Handle Black Mug 2">
+    <div class="carousel">
+      <img src="images/1011.jpg" alt="Inner + Handle Black Mug">
+      <img src="images/1012.jpg" alt="Inner + Handle Black Mug 2">
+    </div>
     <div class="name">Inner + Handle Black Mug</div>
     <div class="price">₹219</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1013.jpg" alt="Inner + Handle Pink Mug">
-    <img src="images/1014.jpg" alt="Inner + Handle Pink Mug 2">
+    <div class="carousel">
+      <img src="images/1013.jpg" alt="Inner + Handle Pink Mug">
+      <img src="images/1014.jpg" alt="Inner + Handle Pink Mug 2">
+    </div>
     <div class="name">Inner + Handle Pink Mug</div>
     <div class="price">₹219</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1015.jpg" alt="Inner + Handle Orange Mug">
-    <img src="images/1016.jpg" alt="Inner + Handle Orange Mug 2">
+    <div class="carousel">
+      <img src="images/1015.jpg" alt="Inner + Handle Orange Mug">
+      <img src="images/1016.jpg" alt="Inner + Handle Orange Mug 2">
+    </div>
     <div class="name">Inner + Handle Orange Mug</div>
     <div class="price">₹219</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1017.jpg" alt="Orange Heart Handle Mug">
-    <img src="images/1018.jpg" alt="Orange Heart Handle Mug 2">
+    <div class="carousel">
+      <img src="images/1017.jpg" alt="Orange Heart Handle Mug">
+      <img src="images/1018.jpg" alt="Orange Heart Handle Mug 2">
+    </div>
     <div class="name">Orange Heart Handle Mug</div>
     <div class="price">₹239</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1019.jpg" alt="Red Heart Handle Mug">
-    <img src="images/1020.jpg" alt="Red Heart Handle Mug 2">
+    <div class="carousel">
+      <img src="images/1019.jpg" alt="Red Heart Handle Mug">
+      <img src="images/1020.jpg" alt="Red Heart Handle Mug 2">
+    </div>
     <div class="name">Red Heart Handle Mug</div>
     <div class="price">₹239</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1021.jpg" alt="Pink Heart Handle Mug">
-    <img src="images/1022.jpg" alt="Pink Heart Handle Mug 2">
+    <div class="carousel">
+      <img src="images/1021.jpg" alt="Pink Heart Handle Mug">
+      <img src="images/1022.jpg" alt="Pink Heart Handle Mug 2">
+    </div>
     <div class="name">Pink Heart Handle Mug</div>
     <div class="price">₹239</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1023.jpg" alt="Yellow Heart Handle Mug">
-    <img src="images/1024.jpg" alt="Yellow Heart Handle Mug 2">
+    <div class="carousel">
+      <img src="images/1023.jpg" alt="Yellow Heart Handle Mug">
+      <img src="images/1024.jpg" alt="Yellow Heart Handle Mug 2">
+    </div>
     <div class="name">Yellow Heart Handle Mug</div>
     <div class="price">₹239</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
 </div>
 
-<!-- -------------------
-Sub-segment 3: Premium Patch Mugs
--------------------- -->
 <h3>Premium Patch Mugs</h3>
 <div class="product-grid">
   <div class="product-card">
-    <img src="images/1025.jpg" alt="Premium Red Patch Mug">
-    <img src="images/1026.jpg" alt="Premium Red Patch Mug 2">
+    <div class="carousel">
+      <img src="images/1025.jpg" alt="Premium Red Patch Mug">
+      <img src="images/1026.jpg" alt="Premium Red Patch Mug 2">
+    </div>
     <div class="name">Premium Red Patch Mug</div>
     <div class="price">₹249</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
   <div class="product-card">
-    <img src="images/1027.jpg" alt="Premium Blue Patch Mug">
-    <img src="images/1028.jpg" alt="Premium Blue Patch Mug 2">
+    <div class="carousel">
+      <img src="images/1027.jpg" alt="Premium Blue Patch Mug">
+      <img src="images/1028.jpg" alt="Premium Blue Patch Mug 2">
+    </div>
     <div class="name">Premium Blue Patch Mug</div>
     <div class="price">₹249</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
   <div class="product-card">
-    <img src="images/1029.jpg" alt="Premium Black Patch Mug">
-    <img src="images/1030.jpg" alt="Premium Black Patch Mug 2">
+    <div class="carousel">
+      <img src="images/1029.jpg" alt="Premium Black Patch Mug">
+      <img src="images/1030.jpg" alt="Premium Black Patch Mug 2">
+    </div>
     <div class="name">Premium Black Patch Mug</div>
     <div class="price">₹249</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
 </div>
 
-<!-- -------------------
-Sub-segment 4: Electroplated Mugs
--------------------- -->
 <h3>Electroplated Mugs</h3>
 <div class="product-grid">
   <div class="product-card">
-    <img src="images/1031.jpg" alt="Electroplated Golden Mug">
-    <img src="images/1032.jpg" alt="Electroplated Golden Mug 2">
+    <div class="carousel">
+      <img src="images/1031.jpg" alt="Electroplated Golden Mug">
+      <img src="images/1032.jpg" alt="Electroplated Golden Mug 2">
+    </div>
     <div class="name">Electroplated Golden Mug</div>
     <div class="price">₹279</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
   <div class="product-card">
-    <img src="images/1033.jpg" alt="Electroplated Silver Mug">
-    <img src="images/1034.jpg" alt="Electroplated Silver Mug 2">
+    <div class="carousel">
+      <img src="images/1033.jpg" alt="Electroplated Silver Mug">
+      <img src="images/1034.jpg" alt="Electroplated Silver Mug 2">
+    </div>
     <div class="name">Electroplated Silver Mug</div>
     <div class="price">₹279</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
 </div>
 
-<!-- -------------------
-Sub-segment 5: Neon Mugs
--------------------- -->
 <h3>Neon Mugs</h3>
 <div class="product-grid">
   <div class="product-card">
-    <img src="images/1035.jpg" alt="Neon Orange Mug">
-    <img src="images/1036.jpg" alt="Neon Orange Mug 2">
+    <div class="carousel">
+      <img src="images/1035.jpg" alt="Neon Orange Mug">
+      <img src="images/1036.jpg" alt="Neon Orange Mug 2">
+    </div>
     <div class="name">Neon Orange Mug</div>
     <div class="price">₹259</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
   <div class="product-card">
-    <img src="images/1037.jpg" alt="Neon Red Mug">
-    <img src="images/1038.jpg" alt="Neon Red Mug 2">
+    <div class="carousel">
+      <img src="images/1037.jpg" alt="Neon Red Mug">
+      <img src="images/1038.jpg" alt="Neon Red Mug 2">
+    </div>
     <div class="name">Neon Red Mug</div>
     <div class="price">₹259</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
   <div class="product-card">
-    <img src="images/1039.jpg" alt="Neon Blue Mug">
-    <img src="images/1040.jpg" alt="Neon Blue Mug 2">
+    <div class="carousel">
+      <img src="images/1039.jpg" alt="Neon Blue Mug">
+      <img src="images/1040.jpg" alt="Neon Blue Mug 2">
+    </div>
     <div class="name">Neon Blue Mug</div>
     <div class="price">₹259</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
 </div>
 
-<!-- -------------------
-Sub-segment 6: Magic Mugs
--------------------- -->
 <h3>Magic Mugs</h3>
 <div class="product-grid">
   <div class="product-card">
-    <img src="images/1041.jpg" alt="Black Inner Heart Handle Magic Mug">
-    <img src="images/1042.jpg" alt="Black Inner Heart Handle Magic Mug 2">
+    <div class="carousel">
+      <img src="images/1041.jpg" alt="Black Inner Heart Handle Magic Mug">
+      <img src="images/1042.jpg" alt="Black Inner Heart Handle Magic Mug 2">
+    </div>
     <div class="name">Black Inner Heart Handle Magic Mug</div>
     <div class="price">₹349</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1043.jpg" alt="Black Magic Mug">
-    <img src="images/1044.jpg" alt="Black Magic Mug 2">
+    <div class="carousel">
+      <img src="images/1043.jpg" alt="Black Magic Mug">
+      <img src="images/1044.jpg" alt="Black Magic Mug 2">
+    </div>
     <div class="name">Black Magic Mug</div>
     <div class="price">₹299</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1045.jpg" alt="Glass Magic Mug">
-    <img src="images/1046.jpg" alt="Glass Magic Mug 2">
+    <div class="carousel">
+      <img src="images/1045.jpg" alt="Glass Magic Mug">
+      <img src="images/1046.jpg" alt="Glass Magic Mug 2">
+    </div>
     <div class="name">Glass Magic Mug</div>
     <div class="price">₹319</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1047.jpg" alt="Red Magic Mug">
-    <img src="images/1048.jpg" alt="Red Magic Mug 2">
+    <div class="carousel">
+      <img src="images/1047.jpg" alt="Red Magic Mug">
+      <img src="images/1048.jpg" alt="Red Magic Mug 2">
+    </div>
     <div class="name">Red Magic Mug</div>
     <div class="price">₹299</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1049.jpg" alt="Blue Magic Mug">
-    <img src="images/1050.jpg" alt="Blue Magic Mug 2">
+    <div class="carousel">
+      <img src="images/1049.jpg" alt="Blue Magic Mug">
+      <img src="images/1050.jpg" alt="Blue Magic Mug 2">
+    </div>
     <div class="name">Blue Magic Mug</div>
     <div class="price">₹299</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1051.jpg" alt="Sparkle Heart Handle Magic Mug">
-    <img src="images/1052.jpg" alt="Sparkle Heart Handle Magic Mug 2">
+    <div class="carousel">
+      <img src="images/1051.jpg" alt="Sparkle Heart Handle Magic Mug">
+      <img src="images/1052.jpg" alt="Sparkle Heart Handle Magic Mug 2">
+    </div>
     <div class="name">Sparkle Heart Handle Magic Mug</div>
     <div class="price">₹359</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1053.jpg" alt="Sparkle Black Magic Mug">
-    <img src="images/1054.jpg" alt="Sparkle Black Magic Mug 2">
+    <div class="carousel">
+      <img src="images/1053.jpg" alt="Sparkle Black Magic Mug">
+      <img src="images/1054.jpg" alt="Sparkle Black Magic Mug 2">
+    </div>
     <div class="name">Sparkle Black Magic Mug</div>
     <div class="price">₹349</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
 </div>
 
-<!-- -------------------
-Sub-segment 7: Glass & Beer Mugs / Utility
--------------------- -->
 <h3>Glass & Beer Mugs / Utility</h3>
 <div class="product-grid">
   <div class="product-card">
-    <img src="images/1055.jpg" alt="Clear Glass Mug">
-    <img src="images/1056.jpg" alt="Clear Glass Mug 2">
-    <div class="name">Clear Glass Mug</div>
-    <div class="price">₹259</div>
-    <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
-  </div>
-
-  <div class="product-card">
-    <img src="images/1057.jpg" alt="Frosted Glass Mug">
-    <img src="images/1058.jpg" alt="Frosted Glass Mug 2">
-    <div class="name">Frosted Glass Mug</div>
-    <div class="price">₹249</div>
-    <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
-  </div>
-
-  <div class="product-card">
-    <img src="images/1059.jpg" alt="Frosted Beer Mug">
-    <img src="images/1060.jpg" alt="Frosted Beer Mug 2">
+    <div class="carousel">
+      <img src="images/1055.jpg" alt="Frosted Beer Mug">
+      <img src="images/1056.jpg" alt="Frosted Beer Mug 2">
+    </div>
     <div class="name">Frosted Beer Mug</div>
     <div class="price">₹449</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1061.jpg" alt="Glass Beer Mug">
-    <img src="images/1062.jpg" alt="Glass Beer Mug 2">
+    <div class="carousel">
+      <img src="images/1057.jpg" alt="Glass Beer Mug">
+      <img src="images/1058.jpg" alt="Glass Beer Mug 2">
+    </div>
     <div class="name">Glass Beer Mug</div>
     <div class="price">₹459</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
-
   <div class="product-card">
-    <img src="images/1063.jpg" alt="Flower Pot / Pen Stand">
-    <img src="images/1064.jpg" alt="Flower Pot / Pen Stand 2">
+    <div class="carousel">
+      <img src="images/1059.jpg" alt="Flower Pot / Pen Stand">
+      <img src="images/1060.jpg" alt="Flower Pot / Pen Stand 2">
+    </div>
     <div class="name">Flower Pot / Pen Stand</div>
     <div class="price">₹149</div>
     <a class="order-btn" href="https://wa.me/918447830914">Order Now</a>
   </div>
 </div>
+
+<script>
+document.querySelectorAll('.carousel').forEach(carousel => {
+  const images = carousel.querySelectorAll('img');
+  let current = 0;
+  images[current].classList.add('active');
+
+  setInterval(() => {
+    images[current].classList.remove('active');
+    current = (current + 1) % images.length;
+    images[current].classList.add('active');
+  }, 2000);
+});
+</script>
 
 </body>
 </html>
