@@ -1,54 +1,58 @@
-/* -------------------------------
+/* =========================
    Global Styles
---------------------------------- */
+============================ */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #fff0f5; /* very light pink */
+    font-family: 'Arial', sans-serif;
+    background-color: #fff0f5; /* Light pink */
+    margin: 0;
+    padding: 20px;
     color: #333;
-    margin: 20px;
-    line-height: 1.6;
 }
 
-/* -------------------------------
-   Headers
---------------------------------- */
 h3 {
-    color: #E91E63; /* vibrant pink */
+    color: #E91E63; /* Vibrant pink */
+    font-size: 24px;
     border-bottom: 3px solid #E91E63;
     padding-bottom: 5px;
     margin-top: 30px;
+    margin-bottom: 10px;
 }
 
-/* -------------------------------
-   Product Card Grid
---------------------------------- */
+/* =========================
+   Product Grid
+============================ */
 .product-grid {
     display: flex;
     flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 15px;
+    gap: 20px;
+    justify-content: flex-start;
 }
 
-/* -------------------------------
-   Individual Product Card
---------------------------------- */
+/* =========================
+   Product Card
+============================ */
 .product-card {
-    background-color: #fff;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    flex: 1 1 200px; /* responsive width */
-    max-width: 250px;
-    padding: 10px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    padding: 12px;
+    width: 220px;
     text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
-/* -------------------------------
-   Carousel inside product card
---------------------------------- */
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   Carousel
+============================ */
 .carousel {
     position: relative;
     width: 100%;
-    height: 200px; /* adjust as needed */
+    height: 200px;
     overflow: hidden;
     border-radius: 8px;
     margin-bottom: 10px;
@@ -62,52 +66,60 @@ h3 {
     left: 0;
     opacity: 0;
     transition: opacity 0.5s ease-in-out;
+    object-fit: cover;
 }
 
 .carousel img.active {
     opacity: 1;
 }
 
-/* -------------------------------
-   Product Name & Price
---------------------------------- */
+/* =========================
+   Product Info
+============================ */
 .product-card .name {
     font-weight: bold;
-    color: #C2185B; /* slightly darker pink */
+    color: #C2185B; /* Dark Pink */
+    font-size: 16px;
     margin-bottom: 5px;
 }
 
 .product-card .price {
-    color: #E91E63;
-    font-size: 16px;
+    color: #E91E63; /* Vibrant pink */
+    font-size: 15px;
     margin-bottom: 10px;
 }
 
-/* -------------------------------
-   Order Button
---------------------------------- */
+/* =========================
+   WhatsApp Button
+============================ */
 .product-card .order-btn {
     background-color: #E91E63;
     color: #fff;
     border: none;
-    border-radius: 5px;
+    border-radius: 6px;
     padding: 8px 12px;
-    cursor: pointer;
     font-weight: bold;
     text-decoration: none;
     display: inline-block;
+    transition: background-color 0.3s, transform 0.2s;
 }
 
 .product-card .order-btn:hover {
     background-color: #C2185B;
+    transform: scale(1.05);
 }
 
-/* -------------------------------
-   Responsive Mobile
---------------------------------- */
-@media screen and (max-width: 600px) {
+/* =========================
+   Responsive
+============================ */
+@media screen and (max-width: 768px) {
     .product-grid {
-        flex-direction: column;
-        align-items: center;
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .product-card {
+        width: 90%;
     }
 }
